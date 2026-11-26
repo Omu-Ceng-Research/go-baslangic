@@ -34,11 +34,11 @@ ya da başka bir aracın ayrıca kurulması gerekmemektedir.
 
 | Sistem | Kurulum |
 |---|---|
-| **Windows 10/11** | [Docker Desktop](https://www.docker.com/products/docker-desktop/)'ı kurun. Kurulumda **WSL 2** seçeneğini işaretli bırakın. Kurulum sırasında bilgisayarın yeniden başlatılması gerekebilir. |
+| **Windows 10/11** | [Docker Desktop](https://www.docker.com/products/docker-desktop/)'ı kurunuz. Kurulumda **WSL 2** seçeneğini işaretli bırakınız. Kurulum sırasında bilgisayarın yeniden başlatılması gerekebilir. |
 | **macOS** (Intel ya da Apple M1–M4) | [Docker Desktop](https://www.docker.com/products/docker-desktop/) ya da daha hafif bir alternatif olan [OrbStack](https://orbstack.dev). |
-| **Linux** | `sudo apt install docker.io`, ardından `sudo usermod -aG docker $USER` ve oturumu kapatıp yeniden açın. |
+| **Linux** | `sudo apt install docker.io`, ardından `sudo usermod -aG docker $USER` ve oturumu kapatıp yeniden açınız. |
 
-Kontrol için bir terminalde şunu çalıştırın:
+Kontrol için bir terminalde şunu çalıştırınız:
 
 ```bash
 docker run --rm hello-world
@@ -48,9 +48,9 @@ docker run --rm hello-world
 
 > [!IMPORTANT]
 > Docker Desktop'ta **Settings → Resources** bölümünden Docker'a **en az 4 GB bellek**
-> ayırın. Daha az bellekle model programları açılırken sessizce kapanmaktadır.
+> ayırınız. Daha az bellekle model programları açılırken sessizce kapanmaktadır.
 
-Sonra bu repoyu indirin: sağ üstteki yeşil **Code** düğmesinden **Download ZIP** ya da
+Sonra bu repoyu indiriniz: sağ üstteki yeşil **Code** düğmesinden **Download ZIP** ya da
 
 ```bash
 git clone https://github.com/Omu-Ceng-Research/go-baslangic.git
@@ -62,7 +62,7 @@ Docker Desktop açıkken, bu klasörün içinde:
 
 | Sistem | Komut |
 |---|---|
-| Windows | `baslat.cmd` dosyasına **çift tıklayın** |
+| Windows | `baslat.cmd` dosyasına **çift tıklayınız** |
 | macOS / Linux | `./baslat.sh` |
 
 İlk çalıştırmada yaklaşık **900 MB** indirilmektedir; bu işlem birkaç dakika sürebilir.
@@ -72,33 +72,33 @@ görüntülenmektedir; komutlar bu terminale yazılmalıdır.
 ## 4. Konteynerin içinde sık kullanılan komutlar
 
 ```bash
-ders 01                  # 01. dersi derle ve çalıştır
-ders 10 -adet 300000     # derse argüman ver
-ders 15                  # testleri ve ölçümleri (benchmark) çalıştır
-cd /calisma              # derlenmiş programlar (d01, d10 ...) burada
-strace -c ./d08          # programın yaptığı sistem çağrılarını say
-man 2 mmap               # bir sistem çağrısının belgesini oku
-exit                     # çık
+ders 01                  # 01. dersi derler ve çalıştırır
+ders 10 -adet 300000     # derse argüman verir
+ders 15                  # testleri ve ölçümleri (benchmark) çalıştırır
+cd /calisma              # derlenmiş programlar (d01, d10 ...) buradadır
+strace -c ./d08          # programın yaptığı sistem çağrılarını sayar
+man 2 mmap               # bir sistem çağrısının belgesini gösterir
+exit                     # ortamdan çıkar
 ```
 
 - **Kodu kendi bilgisayarınızdaki editörle** (VS Code, GoLand, Notepad++ vb.) bu klasörde
-  düzenleyin. Değişiklikler konteynerde anında görünmektedir; `ders NN` ile yeniden
+  düzenleyiniz. Değişiklikler konteynerde anında görünmektedir; `ders NN` ile yeniden
   çalıştırmanız yeterlidir.
 - **İkinci terminal:** Bazı derslerde iki terminal gerekmektedir (ör. ders 12'de `kill`, ders 14'te
-  `nc`). Başlatma scriptini (`baslat.cmd` / `baslat.sh`) bir kez daha çalıştırın; script açık olan
+  `nc`). Başlatma scriptini (`baslat.cmd` / `baslat.sh`) bir kez daha çalıştırınız; script açık olan
   ortama ikinci bir terminal açmaktadır.
 - `exit` ile çıktığınızda ortam kapanmaktadır. Kodunuz ve `/calisma` klasörü
   **silinmemektedir**; bir sonraki açılışta yerinde durmaktadır.
 
 ## 5. Her derste ne yapacaksınız?
 
-1. Dersin `main.go` dosyasını baştan sona okuyun. Açıklamalar kodun içindedir ve C, Java,
+1. Dersin `main.go` dosyasını baştan sona okuyunuz. Açıklamalar kodun içindedir ve C, Java,
    Ruby'deki karşılıkları belirtilmiştir.
-2. `ders NN` ile çalıştırın, çıktıyı kodla karşılaştırın.
-3. Dosyanın sonundaki **DENEYİN / SORULAR / ALIŞTIRMA** bölümlerini yapın.
+2. `ders NN` ile çalıştırınız, çıktıyı kodla karşılaştırınız.
+3. Dosyanın sonundaki **DENEYİN / SORULAR / ALIŞTIRMA** bölümlerini yapınız.
 
 Ölçüm yapan derslerde (08, 10, 15) sonuçlar makineden makineye ve çalıştırmadan
-çalıştırmaya değişmektedir. Tek ölçüme güvenmeyin; birkaç kez tekrarlayın
+çalıştırmaya değişmektedir. Tek ölçüme güvenmeyiniz; birkaç kez tekrarlayınız
 (ör. `go test -bench . -count 5`).
 
 ## 6. Dersler
@@ -137,7 +137,7 @@ grupta bir kişinin bilgisayarı yeterlidir.
 Windows'ta komut satırından: `baslat.cmd model` ya da `baslat.cmd llm`. Katmanlar ortak
 olduğundan büyük imajı indiren kullanıcı küçük imajları da indirmiş sayılmaktadır.
 
-İçine girince kurulumu doğrulayın:
+İçine girince kurulumu doğrulayınız:
 
 ```bash
 model-kontrol
@@ -156,33 +156,33 @@ buna göre seçilmelidir.
 
 | Belirti | Çözüm |
 |---|---|
-| "Docker kurulu değil" | 2. adımdaki kurulumu yapın. Kurulumdan sonra terminali kapatıp yeniden açın. |
-| "Docker çalışmıyor" | Docker Desktop uygulamasını açın, motorun çalıştığını gösteren durumu bekleyin, sonra tekrar deneyin. |
-| Windows'ta "WSL 2 installation is incomplete" ya da benzeri | Yönetici olarak açılmış PowerShell'de `wsl --update`, sonra bilgisayarı yeniden başlatın. |
-| Windows'ta "Virtualization is not enabled" | BIOS/UEFI ayarlarında **Intel VT-x** ya da **AMD-V / SVM** seçeneğini açın. Bilgisayarınızın markasına göre arayın. |
-| İndirme çok yavaş ya da yarıda kesiliyor | Scripti tekrar çalıştırın; tamamlanmış parçalar yeniden indirilmemektedir. Okul ağında herkes aynı anda indirdiğinde hız düşmektedir; indirmenin evde yapılması önerilmektedir. |
-| `model-kontrol` çalışırken `Killed` yazıp kapanıyor | Docker'a ayrılan bellek yetersizdir. **Settings → Resources → Memory** değerini en az 4 GB yapın, tarayıcı gibi büyük programları kapatıp tekrar deneyin. |
-| Ders 09–12 Windows'ta `go run` ile derlenmiyor | Normaldir; bu dersler yalnızca Linux içindir. Docker ortamının içinde `ders 09` ile çalıştırın. |
-| "Ders bulunamadı" | Ortamı bu klasörün içinden başlattığınızdan emin olun. |
+| "Docker kurulu değil" | 2. adımdaki kurulumu yapınız. Kurulumdan sonra terminali kapatıp yeniden açınız. |
+| "Docker çalışmıyor" | Docker Desktop uygulamasını açınız, motorun çalıştığını gösteren durumu bekleyiniz, sonra tekrar deneyiniz. |
+| Windows'ta "WSL 2 installation is incomplete" ya da benzeri | Yönetici olarak açılmış PowerShell'de `wsl --update`, sonra bilgisayarı yeniden başlatınız. |
+| Windows'ta "Virtualization is not enabled" | BIOS/UEFI ayarlarında **Intel VT-x** ya da **AMD-V / SVM** seçeneğini açınız. Bilgisayarınızın markasına göre arayınız. |
+| İndirme çok yavaş ya da yarıda kesiliyor | Scripti tekrar çalıştırınız; tamamlanmış parçalar yeniden indirilmemektedir. Okul ağında herkes aynı anda indirdiğinde hız düşmektedir; indirmenin evde yapılması önerilmektedir. |
+| `model-kontrol` çalışırken `Killed` yazıp kapanıyor | Docker'a ayrılan bellek yetersizdir. **Settings → Resources → Memory** değerini en az 4 GB yapınız, tarayıcı gibi büyük programları kapatıp tekrar deneyiniz. |
+| Ders 09–12 Windows'ta `go run` ile derlenmiyor | Normaldir; bu dersler yalnızca Linux içindir. Docker ortamının içinde `ders 09` ile çalıştırınız. |
+| "Ders bulunamadı" | Ortamı bu klasörün içinden başlattığınızdan emin olunuz. |
 
 Bunlarla çözülmeyen bir sorunda **hata mesajının tamamını** (ekran görüntüsü değil, metin
 olarak), işletim sisteminizi ve hangi komutu çalıştırdığınızı yazarak dersin iletişim
-kanalından sorun.
+kanalından sorunuz.
 
 ## 9. Ayrıntılar
 
 ### VS Code ile (isteğe bağlı)
 
-"Dev Containers" eklentisini kurun, bu klasörü açın ve sağ alttaki **Reopen in Container**
-düğmesine basın. Editör, terminal ve Go eklentisi doğrudan konteynerin içinde çalışmaktadır.
+"Dev Containers" eklentisini kurunuz, bu klasörü açınız ve sağ alttaki **Reopen in Container**
+düğmesine basınız. Editör, terminal ve Go eklentisi doğrudan konteynerin içinde çalışmaktadır.
 
 ### Docker yerine
 
 - **Windows, WSL2 + Ubuntu:** `wsl --install` ile Ubuntu kurup Go'yu oraya kurabilirsiniz.
-  Dosyaları `C:\` altında değil WSL'in kendi diskinde (`~/...`) tutun; aksi hâlde ölçüm
+  Dosyaları `C:\` altında değil WSL'in kendi diskinde (`~/...`) tutunuz; aksi hâlde ölçüm
   dersleri yavaş ve yanıltıcı sonuç vermektedir.
 - **Linux:** Go'yu <https://go.dev/dl> adresinden kurup `go run ./01-merhaba` gibi doğrudan
-  çalıştırabilirsiniz. `strace` paketini de kurun. Tüm dersleri derleyip etkileşimsiz
+  çalıştırabilirsiniz. `strace` paketini de kurunuz. Tüm dersleri derleyip etkileşimsiz
   olanları sırayla çalıştırmak için: `./kontrol.sh`
 
 ### Neden kod ve çıktılar ayrı yerde?
@@ -194,7 +194,7 @@ dosya sistemi) çalıştırmaktadır.
 
 ### strace ile gözlem
 
-Sistem çağrısı derslerinde programı önce derleyin, sonra `strace` altında çalıştırın.
+Sistem çağrısı derslerinde programı önce derleyiniz, sonra `strace` altında çalıştırınız.
 `go run` ile çalıştırıldığında derleyicinin çağrıları da görünmektedir. Docker'da
 `ders NN` derlemeyi sizin yerinize yapmaktadır; binary `/calisma/dNN` olarak
 saklanmaktadır.
@@ -207,7 +207,7 @@ strace -f -e trace=clone,clone3,execve,wait4 ./d11
 ```
 
 Go runtime birden fazla thread kullandığı için `-f` bayrağı çoğu zaman gereklidir.
-Çıktıdaki `futex` ve `rt_sigaction` gürültüsünü `-e trace=...` ile filtreleyin.
+Çıktıdaki `futex` ve `rt_sigaction` gürültüsünü `-e trace=...` ile filtreleyiniz.
 
 ### Hızlı karşılaştırma
 
@@ -240,11 +240,11 @@ Go runtime birden fazla thread kullandığı için `-f` bayrağı çoğu zaman g
 |---|---|
 | `01-merhaba` … `15-test-benchmark` | Ders programları |
 | `baslat.cmd`, `baslat.ps1`, `baslat.sh` | Ortamı başlatan scriptler |
-| `docker/` | Ortamın tarifi (dokunmanız gerekmez) |
+| `docker/` | Ortamın tarifi (dokunmanız gerekmemektedir) |
 | `.devcontainer/` | VS Code "Dev Containers" ayarı |
 | `kontrol.sh` | Bütün dersleri sırayla derleyip denetlemektedir |
 
-Bu klasördeki dosyaları silmeyin ya da yeniden adlandırmayın; başlatma scriptleri
+Bu klasördeki dosyaları silmeyiniz ya da yeniden adlandırmayınız; başlatma scriptleri
 onları bu adlarla aramaktadır.
 
 ## Lisans
